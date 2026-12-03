@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve updated [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users, with [more emoji markers and a roomier note dialog](https://github.com/donatj/hootanym/pull/78). I also polished the controls in [Circle Generator](https://github.com/donatj/Circle-Generator), making its block-building circle tool easier to navigate. ([github.com](https://github.com/donatj/hootanym/pull/78))
+I’ve been expanding [Circle Generator](https://github.com/donatj/Circle-Generator), my tool for planning shapes in block-building games. I’m working on [a shape selector and regular polygon generator](https://github.com/donatj/Circle-Generator/pull/144), with adjustable sides and rotation alongside circles and ovals. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
 
-Over in the Quorum Collection’s [Exporter](https://github.com/QuorumCollection/Exporter), I’m working on [support for non-UTF-8 input](https://github.com/QuorumCollection/Exporter/pull/41), so its streamed spreadsheet exports can handle a wider range of text. ([github.com](https://github.com/QuorumCollection/Exporter/pull/41))
+In [RewriteRule Generator](https://github.com/donatj/RewriteRule-Generator), I’ve been prototyping Caddy rules and selectable redirect status codes. I’ve also expanded [FORCE_COLOR](https://github.com/donatj/force-color.org)’s lists of tools and libraries that support forced terminal color. ([github.com](https://github.com/donatj/RewriteRule-Generator/pull/45))
 
-I’ve also been expanding [FORCE_COLOR](https://github.com/donatj/force-color.org), my guide to software that supports forced terminal colors. I merged a community contribution adding .NET to its software listings. ([github.com](https://github.com/donatj/force-color.org/pull/120))
+For the Quorum Collection’s streamed spreadsheet [Exporter](https://github.com/QuorumCollection/Exporter), I added clearer CSV strategy and byte-order-mark options and am working on input encoding. I also clarified a detection limitation in [PhpUserAgent](https://github.com/donatj/PhpUserAgent): some Konqueror user-agent strings don’t identify the browser reliably. ([github.com](https://github.com/QuorumCollection/Exporter/pull/42))
 
 ### What I have been thinking about
 
-I’ve been thinking about the human intuition that good QA brings: noticing not just whether software works, but whether it feels clear and sensible to use. I’ve also been wondering how we might make small graphical interfaces simpler to build. ([hackdot.org](https://hackdot.org/~donatj?utm_source=openai))
+I’ve been enjoying writing Go for small microcontrollers, and thinking about how projects could make it clearer when they target a specialized compiler.
 
-Last update: 2026-12-02
+Last update: 2026-12-03
