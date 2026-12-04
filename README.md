@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve been expanding [Circle Generator](https://github.com/donatj/Circle-Generator), my tool for planning shapes in block-building games. I’m working on [a shape selector and regular polygon generator](https://github.com/donatj/Circle-Generator/pull/144), with adjustable sides and rotation alongside circles and ovals. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
+I’ve been expanding [Circle Generator](https://github.com/donatj/Circle-Generator), my tool for planning block-built shapes. I’m working on [shape selection and regular polygons](https://github.com/donatj/Circle-Generator/pull/144), with adjustable sides and rotation, plus separate settings for circles and ovals. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
 
-In [RewriteRule Generator](https://github.com/donatj/RewriteRule-Generator), I’ve been prototyping Caddy rules and selectable redirect status codes. I’ve also expanded [FORCE_COLOR](https://github.com/donatj/force-color.org)’s lists of tools and libraries that support forced terminal color. ([github.com](https://github.com/donatj/RewriteRule-Generator/pull/45))
+For [RewriteRule Generator](https://github.com/donatj/RewriteRule-Generator), I’ve been prototyping support for Caddy alongside Apache and exploring selectable redirect status codes. That would make it easier to generate temporary redirects or preserve the request method when needed. ([github.com](https://github.com/donatj/RewriteRule-Generator/pull/45))
 
-For the Quorum Collection’s streamed spreadsheet [Exporter](https://github.com/QuorumCollection/Exporter), I added clearer CSV strategy and byte-order-mark options and am working on input encoding. I also clarified a detection limitation in [PhpUserAgent](https://github.com/donatj/PhpUserAgent): some Konqueror user-agent strings don’t identify the browser reliably. ([github.com](https://github.com/QuorumCollection/Exporter/pull/42))
+I’ve also been improving the introduction and usage examples for [force-color.org](https://github.com/donatj/force-color.org), so it’s easier to understand the terminal-color convention and contribute to the site. ([github.com](https://github.com/donatj/force-color.org/pull/132))
 
 ### What I have been thinking about
 
-I’ve been enjoying writing Go for small microcontrollers, and thinking about how projects could make it clearer when they target a specialized compiler.
+I’ve been enjoying [TinyGo](https://tinygo.org/) for small Raspberry Pi Pico experiments, and thinking about how projects could more clearly signal that they target TinyGo rather than standard Go.
 
-Last update: 2026-12-03
+Last update: 2026-12-04
