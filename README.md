@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve been experimenting with [RewriteRule Generator](https://github.com/donatj/RewriteRule-Generator), prototyping Caddy rules and selectable redirect status codes so the generated redirects can serve more situations. ([github.com](https://github.com/donatj/RewriteRule-Generator/pull/45))
+I’ve been expanding [Circle Generator](https://github.com/donatj/Circle-Generator) beyond circles and ovals. I’m experimenting with a shape selector and a regular polygon generator, with controls for side length, number of sides, and rotation—handy for planning block-built shapes. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
 
-I’ve also expanded [force-color.org](https://github.com/donatj/force-color.org)’s compatibility lists with more software and libraries that support forced terminal color. ([github.com](https://github.com/donatj/force-color.org/pull/131))
+I’ve also been tinkering with a couple of Pi Pico projects using [TinyGo](https://tinygo.org/). It’s been a fun way to explore programming small devices in Go.
 
-For the Quorum Collection’s streamed spreadsheet [Exporter](https://github.com/QuorumCollection/Exporter), I’ve been working on normalizing input to UTF-8 and configuring export engines at construction, making encoding and CSV options more explicit. ([github.com](https://github.com/QuorumCollection/Exporter/pull/41))
+Over on [FORCE_COLOR](https://github.com/donatj/force-color.org), I’ve added more compatible tools and libraries to the listings and worked on clearer guidance for using and contributing to the project. The goal is to make it easier to find software that can keep terminal output colorful. ([github.com](https://github.com/donatj/force-color.org/actions?page=2))
 
 ### What I have been thinking about
 
-I’ve been enjoying Go on small microcontrollers and thinking about ways to make projects targeting a smaller compiler easier to distinguish. I’ve also been thinking about probabilistic filters and their useful tradeoff between memory efficiency and occasional false positives. ([donatstudios.com](https://donatstudios.com/))
+I’ve been thinking about how to make TinyGo projects easier to distinguish from ordinary Go projects. I’ve also been reflecting on the human judgment that goes into good QA, and on how much simpler building small graphical interfaces could be. ([hackdot.org](https://hackdot.org/~donatj?utm_source=openai))
 
-Last update: 2026-12-05
+Last update: 2026-12-06
