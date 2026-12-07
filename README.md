@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve been expanding [Circle Generator](https://github.com/donatj/Circle-Generator) beyond circles and ovals. I’m experimenting with a shape selector and a regular polygon generator, with controls for side length, number of sides, and rotation—handy for planning block-built shapes. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
+I’ve added customizable cell-width measurement to [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable), so callers can account for wide characters when aligning tables. I also released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for notes on Hacker News users, with more emoji markers and a refreshed note dialog. ([github.com](https://github.com/donatj/CsvToMarkdownTable/pull/235))
 
-I’ve also been tinkering with a couple of Pi Pico projects using [TinyGo](https://tinygo.org/). It’s been a fun way to explore programming small devices in Go.
+I’ve been experimenting with [RewriteRule Generator](https://github.com/donatj/RewriteRule-Generator), prototyping [rules for Caddy](https://github.com/donatj/RewriteRule-Generator/pull/45) and selectable redirect status codes. I’ve also expanded [force-color.org](https://github.com/donatj/force-color.org)’s lists of tools and libraries that support forced terminal colors. ([github.com](https://github.com/donatj/RewriteRule-Generator/pull/45))
 
-Over on [FORCE_COLOR](https://github.com/donatj/force-color.org), I’ve added more compatible tools and libraries to the listings and worked on clearer guidance for using and contributing to the project. The goal is to make it easier to find software that can keep terminal output colorful. ([github.com](https://github.com/donatj/force-color.org/actions?page=2))
+Over in the Quorum Collection’s [Exporter](https://github.com/QuorumCollection/Exporter), I’ve added clearer options for CSV sheet strategies and byte-order marks. I’m also working on [normalizing input encodings](https://github.com/QuorumCollection/Exporter/pull/41), so its streamed spreadsheet exports can handle text that doesn’t start out as UTF-8. ([github.com](https://github.com/QuorumCollection/Exporter/pull/42))
 
 ### What I have been thinking about
 
-I’ve been thinking about how to make TinyGo projects easier to distinguish from ordinary Go projects. I’ve also been reflecting on the human judgment that goes into good QA, and on how much simpler building small graphical interfaces could be. ([hackdot.org](https://hackdot.org/~donatj?utm_source=openai))
+I’ve been experimenting with a locally running language model and thinking about where it might be useful, while keeping its tendency to hallucinate in mind. I’ve also been enjoying Go on small microcontrollers and wondering how embedded projects could be more clearly distinguished from ordinary Go projects.
 
-Last update: 2026-12-06
+Last update: 2026-12-07
