@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve been enjoying some small Raspberry Pi Pico experiments in TinyGo. It’s been a fun way to explore embedded development using Go. ([hackernews.vinext.workers.dev](https://hackernews.vinext.workers.dev/item/50724771?utm_source=openai))
+I released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It adds more emoji markers and a roomier, resizable note dialog. ([github.com](https://github.com/donatj/hootanym/pull/78))
 
-I’ve also expanded [force-color.org](https://github.com/donatj/force-color.org)’s compatibility lists with more software and libraries, helping developers see where forced terminal color is supported. ([github.com](https://github.com/donatj/force-color.org/commits))
+I also released an update to [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) that lets callers customize how cell widths are measured, helping tables line up when they contain emoji or characters such as Japanese text. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
 
-Over in [PhpUserAgent](https://github.com/donatj/PhpUserAgent), I documented a browser-detection limitation: some browsers use indistinguishable default user-agent strings, so the parser can’t reliably tell them apart. ([github.com](https://github.com/donatj/PhpUserAgent/pull/122))
+Over in the Quorum Collection, I’m working on [Exporter](https://github.com/QuorumCollection/Exporter), its streamed spreadsheet library, to handle non-UTF-8 input and configure export engines at construction. I’ve also expanded [FORCE_COLOR](https://github.com/donatj/force-color.org)’s lists of software and libraries that support forced terminal colors. ([github.com](https://github.com/QuorumCollection/Exporter/pull/41))
 
 ### What I have been thinking about
 
-I’ve been thinking about how a project could make its intended compiler clearer—particularly when it’s written for TinyGo rather than standard Go.
+I’ve been enjoying writing Go for small microcontrollers, and thinking about how a project could more clearly signal that it targets an embedded Go compiler rather than standard Go.
 
-Last update: 2026-12-08
+Last update: 2026-12-09
