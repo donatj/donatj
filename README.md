@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I released an update to [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) that lets callers customize cell-width measurements, making it easier to align tables containing emoji and other wide characters. ([github.com](https://github.com/donatj/CsvToMarkdownTable/pull/235))
+I released an update to [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) that lets callers customize cell-width measurements, making it easier to align tables containing emoji or Japanese text. I also gave [HootaNym](https://github.com/donatj/hootanym), my browser extension for notes on Hacker News users, more emoji markers and a refreshed note dialog. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
 
-I also updated [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users, with more emoji markers and a roomier, resizable note dialog. ([github.com](https://github.com/donatj/hootanym/pull/78))
+I’ve been experimenting with [RewriteRule Generator](https://github.com/donatj/RewriteRule-Generator), prototyping Caddy rules and selectable redirect status codes for cases where a temporary redirect or method-preserving redirect is useful. ([github.com](https://github.com/donatj/RewriteRule-Generator/pull/45))
 
-In the Quorum Collection, I’ve been working on [Exporter](https://github.com/QuorumCollection/Exporter), a streamed spreadsheet library, to configure export engines at construction and handle input encodings more consistently. I’ve also expanded [FORCE_COLOR](https://github.com/donatj/force-color.org)’s lists of software and libraries that support forced terminal colors. ([github.com](https://github.com/QuorumCollection/Exporter/pull/41))
+Over in the Quorum Collection, I’ve continued work on [Exporter](https://github.com/QuorumCollection/Exporter), its streamed spreadsheet library. I’m working on configuring export engines at construction and handling text that isn’t already UTF-8. ([github.com](https://github.com/QuorumCollection/Exporter/pull/41))
 
 ### What I have been thinking about
 
-I’ve been enjoying Go on small microcontrollers and thinking about how projects could more clearly signal that they target an embedded Go compiler rather than standard Go.
+I’ve been enjoying using TinyGo for small microcontroller projects, and wondering how a project could more clearly signal that it targets TinyGo rather than standard Go.
 
-Last update: 2026-12-11
+Last update: 2026-12-12
