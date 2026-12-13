@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I released an update to [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) that lets callers customize cell-width measurements, making it easier to align tables containing emoji or Japanese text. I also gave [HootaNym](https://github.com/donatj/hootanym), my browser extension for notes on Hacker News users, more emoji markers and a refreshed note dialog. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
+I’ve been digging into response latency on a site I host, tracing how much time a request spends on the network and thinking about the physical limits on shaving off milliseconds. ([nitter.cf](https://nitter.cf/donatj?utm_source=openai))
 
-I’ve been experimenting with [RewriteRule Generator](https://github.com/donatj/RewriteRule-Generator), prototyping Caddy rules and selectable redirect status codes for cases where a temporary redirect or method-preserving redirect is useful. ([github.com](https://github.com/donatj/RewriteRule-Generator/pull/45))
+I’ve also been tinkering with a couple of Raspberry Pi Pico projects in [TinyGo](https://tinygo.org/). It’s been a fun way to explore programming for small devices.
 
-Over in the Quorum Collection, I’ve continued work on [Exporter](https://github.com/QuorumCollection/Exporter), its streamed spreadsheet library. I’m working on configuring export engines at construction and handling text that isn’t already UTF-8. ([github.com](https://github.com/QuorumCollection/Exporter/pull/41))
+On the PHP side, I clarified the browser-detection limits in [PhpUserAgent](https://github.com/donatj/PhpUserAgent): some browsers’ default user-agent strings simply don’t identify them uniquely. ([github.com](https://github.com/donatj/PhpUserAgent/pull/122))
 
 ### What I have been thinking about
 
-I’ve been enjoying using TinyGo for small microcontroller projects, and wondering how a project could more clearly signal that it targets TinyGo rather than standard Go.
+I’ve been wondering whether there could be a clearer way to distinguish a TinyGo project from an ordinary Go project—perhaps through a file extension or a module directive.
 
-Last update: 2026-12-12
+Last update: 2026-12-13
