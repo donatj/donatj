@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve been digging into response latency on a site I host, tracing how much time a request spends on the network and thinking about the physical limits on shaving off milliseconds. ([nitter.cf](https://nitter.cf/donatj?utm_source=openai))
+I’ve been experimenting with the language model built into macOS and exploring whether local inference could help expand searches in a small personal tool. I also released an update to [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) that lets callers customize cell-width measurement, helping Markdown columns line up with emoji and wide characters. ([nitter.cf](https://nitter.cf/donatj))
 
-I’ve also been tinkering with a couple of Raspberry Pi Pico projects in [TinyGo](https://tinygo.org/). It’s been a fun way to explore programming for small devices.
+I released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It has more emoji markers and a note field that can be resized vertically. ([github.com](https://github.com/donatj/hootanym/releases))
 
-On the PHP side, I clarified the browser-detection limits in [PhpUserAgent](https://github.com/donatj/PhpUserAgent): some browsers’ default user-agent strings simply don’t identify them uniquely. ([github.com](https://github.com/donatj/PhpUserAgent/pull/122))
+I’ve also been prototyping additions to [RewriteRule Generator](https://github.com/donatj/RewriteRule-Generator): generating Caddy rules and offering redirect status codes for temporary redirects or requests whose methods need to be preserved. ([github.com](https://github.com/donatj/RewriteRule-Generator/pull/45))
 
 ### What I have been thinking about
 
-I’ve been wondering whether there could be a clearer way to distinguish a TinyGo project from an ordinary Go project—perhaps through a file extension or a module directive.
+I’ve enjoyed using Go on small microcontrollers, and I’ve been wondering how projects could make it clearer when they target an embedded compiler rather than standard Go.
 
-Last update: 2026-12-13
+Last update: 2026-12-14
