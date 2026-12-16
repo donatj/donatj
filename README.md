@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It adds more emoji markers and gives the note dialog a more flexible layout. ([github.com](https://github.com/donatj/hootanym/releases))
+I’ve been expanding [Circle Generator](https://github.com/donatj/Circle-Generator), my tool for planning block-built shapes. I’m experimenting with a [shape selector and regular polygon generator](https://github.com/donatj/Circle-Generator/pull/144), including controls for side count and rotation. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
 
-I also released an update to [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) that lets callers customize how cell widths are measured, helping generated tables align when they contain wide Unicode characters. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
+I also released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It adds more emoji markers and a more flexible note dialog. ([github.com](https://github.com/donatj/hootanym/releases/tag/v0.2.0))
 
-And in [Circle Generator](https://github.com/donatj/Circle-Generator), I refreshed the controls for my block-building circle tool, with responsive wrapping and clearer keyboard-focus states. ([github.com](https://github.com/donatj/Circle-Generator/pull/127))
+And in [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable), I added customizable cell-width measurement so generated tables can line up more neatly with wide characters and emoji. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
 
 ### What I have been thinking about
 
-I’ve been enjoying experimenting with Go on small microcontrollers, and thinking about how projects could make their intended compiler clearer. I’ve also been thinking about font licensing and how easy it is to assume a font bundled with an operating system is free to use on the web.
+I’ve been enjoying writing Go for tiny microcontrollers and thinking about how projects could make their intended compiler clearer. I’ve also been thinking about font licensing—and how easy it is to assume a font bundled with an operating system is free to use on the web.
 
-Last update: 2026-12-15
+Last update: 2026-12-16
