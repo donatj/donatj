@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve been expanding [Circle Generator](https://github.com/donatj/Circle-Generator), my tool for planning block-built shapes. I’m experimenting with a [shape selector and regular polygon generator](https://github.com/donatj/Circle-Generator/pull/144), including controls for side count and rotation. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
+I’ve been expanding [Circle Generator](https://github.com/donatj/Circle-Generator), my tool for planning block-built shapes. I’m experimenting with [shape selection and regular polygons](https://github.com/donatj/Circle-Generator/pull/144), including controls for side length and rotation. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
 
-I also released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It adds more emoji markers and a more flexible note dialog. ([github.com](https://github.com/donatj/hootanym/releases/tag/v0.2.0))
+I also released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It adds more emoji markers and gives the note dialog a more flexible layout. ([github.com](https://github.com/donatj/HootaNym/releases))
 
-And in [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable), I added customizable cell-width measurement so generated tables can line up more neatly with wide characters and emoji. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
+Over in [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable), I added customizable cell-width measurement, so callers can improve table alignment for wide Unicode characters and emoji. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
 
 ### What I have been thinking about
 
-I’ve been enjoying writing Go for tiny microcontrollers and thinking about how projects could make their intended compiler clearer. I’ve also been thinking about font licensing—and how easy it is to assume a font bundled with an operating system is free to use on the web.
+I’ve been thinking about how easily font licensing can be overlooked when a font comes bundled with an operating system. I’ve also been reflecting on the uneven rhythm of creative work: productive days don’t always arrive on a tidy schedule.
 
-Last update: 2026-12-16
+Last update: 2026-12-17
