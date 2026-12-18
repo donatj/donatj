@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve been expanding [Circle Generator](https://github.com/donatj/Circle-Generator), my tool for planning block-built shapes. I’m experimenting with [shape selection and regular polygons](https://github.com/donatj/Circle-Generator/pull/144), including controls for side length and rotation. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
+I’ve been experimenting with the local language model built into macOS, calling it programmatically and exploring whether it could help expand searches in a small personal tool. ([nitter.cf](https://nitter.cf/donatj))
 
-I also released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It adds more emoji markers and gives the note dialog a more flexible layout. ([github.com](https://github.com/donatj/HootaNym/releases))
+I also released an update to [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) that lets callers customize how column widths are measured, making it possible to align Japanese text and emoji more neatly in Markdown tables. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
 
-Over in [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable), I added customizable cell-width measurement, so callers can improve table alignment for wide Unicode characters and emoji. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
+I kept the existing JavaScript string-length measurement as the default, so the new option is there when a project needs more language-aware alignment.
 
 ### What I have been thinking about
 
-I’ve been thinking about how easily font licensing can be overlooked when a font comes bundled with an operating system. I’ve also been reflecting on the uneven rhythm of creative work: productive days don’t always arrive on a tidy schedule.
+I’ve been thinking about how uneven software work can be: productive days and bursts of activity don’t necessarily follow a regular schedule. I’ve also been reminded that fonts bundled with an operating system aren’t automatically licensed for use on a web server.
 
-Last update: 2026-12-17
+Last update: 2026-12-18
