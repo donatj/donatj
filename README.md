@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve been experimenting with the local language model built into macOS, calling it programmatically and exploring whether it could help expand searches in a small personal tool. ([nitter.cf](https://nitter.cf/donatj))
+I’ve been updating an app whose previous release included a 32-bit macOS build—a little reminder of how long some software stays useful. ([teapaw.org](https://www.teapaw.org/donatj))
 
-I also released an update to [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) that lets callers customize how column widths are measured, making it possible to align Japanese text and emoji more neatly in Markdown tables. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
+I’ve also taken to sharing patches that can be applied with `git am` as part of my code-review workflow. ([teapaw.org](https://www.teapaw.org/donatj))
 
-I kept the existing JavaScript string-length measurement as the default, so the new option is there when a project needs more language-aware alignment.
+On the experimental side, I’ve been trying out the language model built into macOS. It’s quick to run locally, and I’m considering whether it could help expand searches in a small personal tool. ([teapaw.org](https://www.teapaw.org/donatj))
 
 ### What I have been thinking about
 
-I’ve been thinking about how uneven software work can be: productive days and bursts of activity don’t necessarily follow a regular schedule. I’ve also been reminded that fonts bundled with an operating system aren’t automatically licensed for use on a web server.
+I’m excited about WebAssembly as a bridge between languages and environments. I’ve also been thinking about how uneven software work can be: productive days and bursts of pull requests don’t necessarily follow a steady daily pattern. ([teapaw.org](https://www.teapaw.org/donatj))
 
-Last update: 2026-12-18
+Last update: 2026-12-19
