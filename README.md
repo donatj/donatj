@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve been expanding [Circle Generator](https://github.com/donatj/Circle-Generator), my tool for planning shapes in block-building games. I’m working on [shape selection and a polygon generator](https://github.com/donatj/Circle-Generator/pull/144), with adjustable sides and rotation alongside separate circle and oval controls. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
+I’ve been experimenting with [Circle Generator](https://github.com/donatj/Circle-Generator), my block-building shape tool. I’m working on [a shape selector and polygon generator](https://github.com/donatj/Circle-Generator/pull/144), with adjustable sides and rotation alongside circles and ovals. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
 
-I also released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It adds more emoji markers and gives the note dialog a more flexible layout. ([github.com](https://github.com/donatj/HootaNym/releases))
+I released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It adds more emoji markers and refreshes the note dialog. ([github.com](https://github.com/donatj/HootaNym/releases))
 
-And in [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable), I added customizable cell-width measurement so generated tables can align more neatly when they contain wide Unicode characters. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
+I also updated [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) so callers can customize how cell widths are measured. That makes it easier to align generated Markdown tables containing wide Unicode characters or emoji. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
 
 ### What I have been thinking about
 
-I’ve been thinking about font licensing and how easy it is to assume that a font bundled with an operating system is free to use on the web. I’ve also been reflecting on how software work tends to come in bursts rather than spreading evenly across a month.
+I’ve been thinking about how uneven creative work can be: some days bring a flurry of changes, while others are quieter. I’ve also been thinking about how easy it is to mistake a font bundled with an operating system for one that’s freely licensed for web use.
 
-Last update: 2026-12-20
+Last update: 2026-12-21
