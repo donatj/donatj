@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve been experimenting with [Circle Generator](https://github.com/donatj/Circle-Generator), my block-building shape tool. I’m working on [a shape selector and polygon generator](https://github.com/donatj/Circle-Generator/pull/144), with adjustable sides and rotation alongside circles and ovals. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
+I’ve rebuilt [Standard Otter](https://github.com/donatj/StandardOtter) as a native macOS app. It still lets me send text through command-line programs, now with restored windows and per-window run options. ([github.com](https://github.com/donatj/StandardOtter/pull/297))
 
-I released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It adds more emoji markers and refreshes the note dialog. ([github.com](https://github.com/donatj/HootaNym/releases))
+In [Circle Generator](https://github.com/donatj/Circle-Generator), I’m experimenting with [shape selection and regular polygons](https://github.com/donatj/Circle-Generator/pull/144), including adjustable side counts and rotation for block-building designs. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
 
-I also updated [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) so callers can customize how cell widths are measured. That makes it easier to align generated Markdown tables containing wide Unicode characters or emoji. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
+I also released an update to [HootaNym](https://github.com/donatj/hootanym), my extension for notes on Hacker News users, with more emoji markers and a resizable note field. And [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) now accepts a custom cell-width function, helping Markdown tables line up with wide Unicode text. ([github.com](https://github.com/donatj/hootanym/releases))
 
 ### What I have been thinking about
 
-I’ve been thinking about how uneven creative work can be: some days bring a flurry of changes, while others are quieter. I’ve also been thinking about how easy it is to mistake a font bundled with an operating system for one that’s freely licensed for web use.
+I’ve been thinking about how easily font licensing can be overlooked when moving a font from a desktop to the web. I’ve also been wondering how AI coding tools distinguish language tokenizers from AI tokenizers.
 
-Last update: 2026-12-21
+Last update: 2026-12-22
