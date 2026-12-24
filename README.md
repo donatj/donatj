@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve been expanding [Circle Generator](https://github.com/donatj/Circle-Generator) beyond circles: I’m experimenting with [shape selection and a regular polygon generator](https://github.com/donatj/Circle-Generator/pull/144), with controls for side length, rotation, and number of sides. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
+I’ve rebuilt [Standard Otter](https://github.com/donatj/StandardOtter) as a native macOS app. It lets me send text to a command and see its output alongside the editor. ([github.com](https://github.com/donatj/StandardOtter/pull/297))
 
-I released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It adds more emoji markers and a more flexible note dialog. ([github.com](https://github.com/donatj/hootanym/releases))
+The new version restores open windows and their contents, loads my shell environment, and gives each window its own run options. I also added a button to run a command immediately. ([github.com](https://github.com/donatj/StandardOtter/pull/297))
 
-I also updated [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) so callers can customize how cell widths are measured. That makes it possible to keep generated Markdown aligned when text includes wide Unicode characters or emoji. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
+I also released an update to [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) that lets callers choose how cell widths are measured, helping generated tables line up when they contain wide Unicode characters. ([github.com](https://github.com/donatj/CsvToMarkdownTable/pull/235))
 
 ### What I have been thinking about
 
 I’ve been thinking about font licensing and how easy it is to assume that a font bundled with an operating system is free to use on the web.
 
-Last update: 2026-12-23
+Last update: 2026-12-24
