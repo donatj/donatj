@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It adds more emoji markers and gives the note dialog a more flexible layout. ([github.com](https://github.com/donatj/hootanym/releases))
+I’ve been experimenting with [Circle Generator](https://github.com/donatj/Circle-Generator), my tool for planning shapes in block-building games. I’m working on [a shape selector and regular polygon generator](https://github.com/donatj/Circle-Generator/pull/144), with controls for side length, number of sides, and rotation. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
 
-I also released an update to [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) that lets callers [customize how cell widths are measured](https://github.com/donatj/CsvToMarkdownTable/pull/235). That helps generated tables line up when they contain wide Unicode characters, including emoji and Japanese text. ([github.com](https://github.com/donatj/CsvToMarkdownTable/pull/235))
+I released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It adds more emoji markers and a more flexible note dialog. ([github.com](https://github.com/donatj/hootanym/releases))
 
-I kept the default measurement based on JavaScript string length, so callers can opt into a different width function when their output needs it. ([github.com](https://github.com/donatj/CsvToMarkdownTable/pull/235))
+I also updated [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) to let callers customize how cell widths are measured, so Markdown tables can line up better when they contain wide Unicode characters or emoji. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
 
 ### What I have been thinking about
 
-I’ve been thinking about font licensing and how easy it is to assume that a font bundled with an operating system is free to use on the web.
+I’ve been thinking about how easily font licensing can be overlooked: a font included with an operating system isn’t necessarily free to put on a website.
 
-Last update: 2026-12-25
+Last update: 2026-12-26
