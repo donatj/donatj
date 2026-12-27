@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve been experimenting with [Circle Generator](https://github.com/donatj/Circle-Generator), my tool for planning shapes in block-building games. I’m working on [a shape selector and regular polygon generator](https://github.com/donatj/Circle-Generator/pull/144), with controls for side length, number of sides, and rotation. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
+I’ve been rebuilding [Standard Otter](https://github.com/donatj/StandardOtter), my tool for piping text through commands, as a [native macOS app](https://github.com/donatj/StandardOtter/pull/297). The SwiftUI version keeps the input-and-output workflow and restores windows and their contents between sessions. ([github.com](https://github.com/donatj/StandardOtter/pull/297))
 
-I released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It adds more emoji markers and a more flexible note dialog. ([github.com](https://github.com/donatj/hootanym/releases))
+I’m also expanding [Circle Generator](https://github.com/donatj/Circle-Generator) beyond circles and ovals. I’ve been working on [shape selection and regular polygons](https://github.com/donatj/Circle-Generator/pull/144), with controls for side length, rotation, and the number of sides. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
 
-I also updated [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) to let callers customize how cell widths are measured, so Markdown tables can line up better when they contain wide Unicode characters or emoji. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
+For [HootaNym](https://github.com/donatj/hootanym), my browser extension for notes on Hacker News users, I released more emoji markers and a refreshed note dialog. I also updated [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) so callers can customize cell-width measurement, helping align tables containing wide Unicode characters. ([github.com](https://github.com/donatj/HootaNym/releases))
 
 ### What I have been thinking about
 
-I’ve been thinking about how easily font licensing can be overlooked: a font included with an operating system isn’t necessarily free to put on a website.
+I’ve been experimenting with local language models and considering small, practical uses for them. I’ve also been thinking about connector durability and the importance of checking font licenses before putting fonts on the web. ([nitter.cf](https://nitter.cf/donatj))
 
-Last update: 2026-12-26
+Last update: 2026-12-27
