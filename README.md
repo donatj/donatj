@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve been rebuilding [Standard Otter](https://github.com/donatj/StandardOtter), my tool for piping text through commands, as a [native macOS app](https://github.com/donatj/StandardOtter/pull/297). The SwiftUI version keeps the input-and-output workflow and restores windows and their contents between sessions. ([github.com](https://github.com/donatj/StandardOtter/pull/297))
+I rebuilt [Standard Otter](https://github.com/donatj/StandardOtter) as a native SwiftUI app. It’s a little macOS tool for sending text through a command and seeing the output, and the new version keeps that workflow while leaving Electron behind. ([github.com](https://github.com/donatj/StandardOtter/pull/297))
 
-I’m also expanding [Circle Generator](https://github.com/donatj/Circle-Generator) beyond circles and ovals. I’ve been working on [shape selection and regular polygons](https://github.com/donatj/Circle-Generator/pull/144), with controls for side length, rotation, and the number of sides. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
+I also added a manual run button, per-window command options, and session restoration. Restored windows bring back their input and output without automatically running their commands.
 
-For [HootaNym](https://github.com/donatj/hootanym), my browser extension for notes on Hacker News users, I released more emoji markers and a refreshed note dialog. I also updated [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) so callers can customize cell-width measurement, helping align tables containing wide Unicode characters. ([github.com](https://github.com/donatj/HootaNym/releases))
+Over in [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable), I added customizable cell-width measurement, so callers can align pretty-printed tables containing wide Unicode characters. ([github.com](https://github.com/donatj/CsvToMarkdownTable/pull/235))
 
 ### What I have been thinking about
 
-I’ve been experimenting with local language models and considering small, practical uses for them. I’ve also been thinking about connector durability and the importance of checking font licenses before putting fonts on the web. ([nitter.cf](https://nitter.cf/donatj))
+I’ve been thinking about writing as a way to test what I know: putting an idea into words can reveal a weak argument or a mistaken assumption before I publish it.
 
-Last update: 2026-12-27
+Last update: 2026-12-28
