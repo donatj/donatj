@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I rebuilt [Standard Otter](https://github.com/donatj/StandardOtter) as a native SwiftUI app. It’s a little macOS tool for sending text through a command and seeing the output, and the new version keeps that workflow while leaving Electron behind. ([github.com](https://github.com/donatj/StandardOtter/pull/297))
+I’ve been exploring new shapes in [Circle Generator](https://github.com/donatj/Circle-Generator), my tool for planning builds in block-based games. I’m working on [a shape selector and polygon generator](https://github.com/donatj/Circle-Generator/pull/144), with controls for side count, length, and rotation. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
 
-I also added a manual run button, per-window command options, and session restoration. Restored windows bring back their input and output without automatically running their commands.
+I released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It includes more emoji markers and a roomier, resizable note dialog. ([github.com](https://github.com/donatj/HootaNym/releases))
 
-Over in [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable), I added customizable cell-width measurement, so callers can align pretty-printed tables containing wide Unicode characters. ([github.com](https://github.com/donatj/CsvToMarkdownTable/pull/235))
+I also released an update to [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) that lets callers customize how cell widths are measured, so tables can align better when they contain wide Unicode characters or emoji. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
 
 ### What I have been thinking about
 
-I’ve been thinking about writing as a way to test what I know: putting an idea into words can reveal a weak argument or a mistaken assumption before I publish it.
+I’ve been thinking about how writing out an idea can test my understanding: sometimes the process reveals a mistaken assumption or a weaker argument than I expected. I value doing that thinking myself, including when a draft never gets published.
 
-Last update: 2026-12-28
+Last update: 2026-12-29
