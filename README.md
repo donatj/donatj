@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve been expanding [Circle Generator](https://github.com/donatj/Circle-Generator), my tool for planning shapes in block-building games. I’m working on [a shape selector and regular polygon generator](https://github.com/donatj/Circle-Generator/pull/144), with adjustable side count and rotation. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
+I’ve [rebuilt](https://github.com/donatj/StandardOtter/pull/297) [Standard Otter](https://github.com/donatj/StandardOtter) as a native macOS app. It’s a small tool for sending text through command-line programs and seeing their output. ([github.com](https://github.com/donatj/StandardOtter/pull/297))
 
-I released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It includes more emoji markers and a resizable note field. ([github.com](https://github.com/donatj/HootaNym/releases))
+I added a manual run button and made command startup run off the main thread. Windows can also restore their input, output, and options between sessions. ([github.com](https://github.com/donatj/StandardOtter/commits))
 
-I also released an update to [CsvToMarkdownTable](https://github.com/donatj/CsvToMarkdownTable) that lets callers customize how cell widths are measured, helping tables line up when they contain emoji or wide Unicode characters. ([github.com](https://github.com/donatj/CsvToMarkdownTable/releases))
+In [p9p2000](https://github.com/donatj/p9p2000), my experimental PHP stream wrapper for 9P, I [added connection options](https://github.com/donatj/p9p2000/pull/21) so callers can set a connection timeout and pass socket settings through the stream context. ([github.com](https://github.com/donatj/p9p2000/pull/21))
 
 ### What I have been thinking about
 
-I’ve been thinking about writing as a way to test my own understanding. Laying an idea out carefully can reveal gaps or weak assumptions—and working through those is part of what makes the exercise worthwhile.
+I’ve been thinking about writing as a way to test my own understanding. Laying an idea out carefully can reveal a mistaken assumption or a weaker argument—and that discovery is valuable even when I never publish the piece.
 
-Last update: 2026-12-30
+Last update: 2026-12-31
