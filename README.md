@@ -12,14 +12,14 @@ I’ve spent fifteen years in EdTech keeping old systems running and new ones fr
 
 ### What I've been up to recently
 
-I’ve [rebuilt](https://github.com/donatj/StandardOtter/pull/297) [Standard Otter](https://github.com/donatj/StandardOtter) as a native macOS app. It’s a small tool for sending text through command-line programs and seeing their output. ([github.com](https://github.com/donatj/StandardOtter/pull/297))
+I’ve been expanding [Circle Generator](https://github.com/donatj/Circle-Generator), my tool for planning block-built shapes. I have a draft change to [add shape selection and regular polygons](https://github.com/donatj/Circle-Generator/pull/144). ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
 
-I added a manual run button and made command startup run off the main thread. Windows can also restore their input, output, and options between sessions. ([github.com](https://github.com/donatj/StandardOtter/commits))
+The polygon experiment has controls for side length, number of sides, and rotation. I’ve also separated circles from ovals and given each shape its own settings, making room for more shapes down the road. ([github.com](https://github.com/donatj/Circle-Generator/pull/144))
 
-In [p9p2000](https://github.com/donatj/p9p2000), my experimental PHP stream wrapper for 9P, I [added connection options](https://github.com/donatj/p9p2000/pull/21) so callers can set a connection timeout and pass socket settings through the stream context. ([github.com](https://github.com/donatj/p9p2000/pull/21))
+I also released an update to [HootaNym](https://github.com/donatj/hootanym), my browser extension for keeping notes on Hacker News users. It brings more emoji markers and a more flexible note dialog. ([github.com](https://github.com/donatj/HootaNym/releases))
 
 ### What I have been thinking about
 
-I’ve been thinking about writing as a way to test my own understanding. Laying an idea out carefully can reveal a mistaken assumption or a weaker argument—and that discovery is valuable even when I never publish the piece.
+I’ve been thinking about writing as a way to test my own understanding. When I try to explain an idea carefully, I sometimes discover that an assumption was wrong or an argument wasn’t as strong as I thought—and that’s a useful part of the process.
 
-Last update: 2026-12-31
+Last update: 2027-01-01
